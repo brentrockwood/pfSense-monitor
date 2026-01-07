@@ -1,0 +1,36 @@
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Baseline and runtime data
+network_baseline.json
+network_threats.log
+access_audit.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local configuration (if exists)
+monitor_config.local.json
+monitor_config.json

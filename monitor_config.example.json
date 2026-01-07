@@ -1,0 +1,51 @@
+{
+  "monitoring": {
+    "router_ip": "192.168.1.1",
+    "poll_interval": 300,
+    "alert_thresholds": {
+      "state_table_usage": 100000,
+      "packet_rate_spike_multiplier": 3.0,
+      "interface_utilization_percent": 80.0,
+      "memory_usage_percent": 85.0
+    }
+  },
+  "alerts": {
+    "email": {
+      "enabled": false,
+      "smtp_server": "",
+      "smtp_port": 587,
+      "username": "",
+      "password": "",
+      "from_address": "",
+      "to_addresses": []
+    },
+    "webhook": {
+      "enabled": false,
+      "url": "",
+      "headers": {}
+    }
+  },
+  "baselines": {
+    "arp_table": {},
+    "interfaces": {},
+    "system_info": {},
+    "firewall_stats": {}
+  },
+  "known_devices": {
+    "example_nas": {
+      "mac": "aa:bb:cc:dd:ee:01",
+      "ip": "192.168.1.100",
+      "description": "NAS Server"
+    },
+    "example_server": {
+      "mac": "aa:bb:cc:dd:ee:02",
+      "ip": "192.168.1.101",
+      "description": "Application Server"
+    },
+    "example_device": {
+      "mac": "aa:bb:cc:dd:ee:03",
+      "ip": "192.168.1.102",
+      "description": "Network Device"
+    }
+  }
+}
